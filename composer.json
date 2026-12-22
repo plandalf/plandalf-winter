@@ -1,0 +1,12 @@
+{
+    "name": "plandalf/wn-checkout-plugin",
+    "type": "winter-plugin",
+    "description": "Buy buttons, Checkouts and Deadline timers for Winter CMS.",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "composer/installers": "^1.11 || ^2.0",
+        "winter/wn-cms-module": "~1.2.15"
+    },
+    "scripts": {"test": "php tests/run.php"}
+}

@@ -1,0 +1,13 @@
+fields:
+    host:
+        label: Plandalf host
+        default: admin.plandalf.dev
+        comment: Enter a subdomain of plandalf.dev without a protocol or path. Deadline timers require your shop’s own host.
+    mode:
+        label: Default Checkout mode
+        type: dropdown
+        default: live
+        options:
+            live: Live
+            test: Test
+        comment: Add your site’s address in Plandalf under Settings → Advanced → Test domains and connect a Stripe test account. Without both, the Checkout is LIVE even when you choose Test.
